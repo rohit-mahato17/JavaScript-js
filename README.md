@@ -72,3 +72,15 @@
     Event handling:
     addEventListener(), onclick, onchange, etc.
     Form handling
+---
+🟣 7. Events
+
+    Mouse events (click, dblclick, mouseover)
+    Keyboard events (keydown, keyup)
+    Input and form events
+    Event bubbling and capturing
+    Event delegation
+    Prevent default behavior (event.preventDefault())
+
+
+

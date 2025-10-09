@@ -103,4 +103,14 @@
     try, catch, finally
     Throwing custom errors
     Error objects
+---
+🟠 10. Asynchronous JavaScript
 
+    Synchronous vs Asynchronous
+    Callbacks
+    Callback Hell
+    Promises (.then(), .catch(), .finally())
+    Async / Await
+    Fetch API
+    setTimeout() and setInterval()
+    Event loop and microtasks

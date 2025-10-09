@@ -141,4 +141,82 @@ Prototype and Prototypal Inheritance
 bind(), call(), apply()
 Higher-order functions
 Currying
-Memoization
+---
+🔴 13. JSON & APIs
+
+What is JSON
+
+Parsing (JSON.parse())
+
+Stringifying (JSON.stringify())
+
+Fetching APIs (GET, POST)
+
+Handling responses
+
+Async/Await with APIs
+
+🟢 14. Storage
+
+LocalStorage
+
+SessionStorage
+
+Cookies
+
+🔵 15. Modules & Tooling
+
+import and export
+
+Bundlers (Vite, Webpack, Parcel)
+
+Transpiling (Babel)
+
+Package managers (npm, yarn)
+
+🟣 16. JavaScript in Browser
+
+Browser APIs
+
+Geolocation API
+
+Web Storage API
+
+Fetch API
+
+Clipboard API
+
+🔵 17. JavaScript in Node.js (if backend use)
+
+Modules (require, exports)
+
+File system
+
+HTTP module
+
+npm packages
+
+Express.js basics
+
+🔴 18. Interview Concepts
+
+Difference between == and ===
+
+Shallow vs Deep copy
+
+Event loop & Call stack
+
+Hoisting
+
+Closures
+
+Promises vs Callbacks
+
+Async/Await vs Promises
+
+Var vs Let vs Const
+
+Temporal Dead Zone
+
+Debouncing and Throttling
+

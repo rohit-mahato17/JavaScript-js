@@ -48,3 +48,15 @@
     Iteration: forEach(), map(), filter(), reduce(), some(), every(), find(), findIndex()
     Sorting and reversing arrays
     Destructuring arrays
+---
+🟤 5. Objects
+
+    Creating objects (literals, constructors)
+    Accessing and modifying properties
+    this keyword
+    Object methods
+    Object destructuring
+    Object.keys(), Object.values(), Object.entries()
+    Spread operator with objects
+    Nested objects
+    

@@ -97,5 +97,10 @@
     Enhanced object literals
     Optional chaining (?.)
     Nullish coalescing (??)
+---
+🔵 9. Error Handling
 
+    try, catch, finally
+    Throwing custom errors
+    Error objects
 

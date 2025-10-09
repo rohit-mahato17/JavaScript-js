@@ -38,3 +38,13 @@
     Return values
     Callback functions
     Higher-order functions
+---
+🔵 4. Arrays
+
+    Creating arrays
+    Accessing elements
+    Common methods:
+    push(), pop(), shift(), unshift(), splice(), slice(), concat(), join(), indexOf()
+    Iteration: forEach(), map(), filter(), reduce(), some(), every(), find(), findIndex()
+    Sorting and reversing arrays
+    Destructuring arrays

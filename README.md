@@ -81,6 +81,21 @@
     Event bubbling and capturing
     Event delegation
     Prevent default behavior (event.preventDefault())
+---
+🟢 8. ES6+ (Modern JavaScript Features)
 
+    let, const
+    Template literals (`Hello ${name}`)
+    Destructuring (arrays & objects)
+    Default parameters
+    Spread and rest operators
+    Modules (import, export)
+    Promises
+    Async/Await
+    Arrow functions
+    Classes
+    Enhanced object literals
+    Optional chaining (?.)
+    Nullish coalescing (??)
 
 

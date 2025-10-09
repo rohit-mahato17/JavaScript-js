@@ -114,3 +114,15 @@
     Fetch API
     setTimeout() and setInterval()
     Event loop and microtasks
+---
+🟤 11. Object-Oriented Programming (OOP)
+
+What is OOP?
+Classes and Objects
+Constructors
+Inheritance (extends, super)
+Encapsulation
+Polymorphism
+Abstraction
+this in classes
+Static methods and properties

@@ -59,4 +59,16 @@
     Object.keys(), Object.values(), Object.entries()
     Spread operator with objects
     Nested objects
-    
+---
+🔴 6. DOM (Document Object Model)
+
+    What is the DOM?
+    Selecting elements:
+    getElementById(), querySelector(), querySelectorAll()
+    Manipulating content:
+    innerText, innerHTML, textContent
+    Manipulating attributes and styles
+    Adding and removing elements
+    Event handling:
+    addEventListener(), onclick, onchange, etc.
+    Form handling

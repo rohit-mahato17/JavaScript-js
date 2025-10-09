@@ -126,3 +126,19 @@ Polymorphism
 Abstraction
 this in classes
 Static methods and properties
+
+---
+
+properties
+
+🟣 12. Advanced Topics
+
+Closures
+Scope (Global, Local, Block)
+Hoisting
+Execution context and Call stack
+Prototype and Prototypal Inheritance
+bind(), call(), apply()
+Higher-order functions
+Currying
+Memoization

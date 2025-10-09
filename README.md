@@ -28,3 +28,13 @@
         for, while, do...while
         for...of, for...in
     break and continue
+---
+🟣 3. Functions
+
+    Function declaration and expression
+    Arrow functions () => {}
+    Default parameters
+    Rest and spread operators
+    Return values
+    Callback functions
+    Higher-order functions

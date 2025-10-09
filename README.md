@@ -1,2 +1,18 @@
 # javascript-js
-Learning core JavaScript concepts with hands-on code
+---
+🟢 1. Basics of JavaScript
+
+    What is JavaScript?
+    Setting up environment (Browser / Node.js)
+    Writing first script
+    console.log() and debugging
+    Comments (//, /* */)
+    Variables (var, let, const)
+    Data types (string, number, boolean, null, undefined, symbol, bigint)
+    Type conversion and coercion
+    Operators
+    Arithmetic (+, -, *, /, %, **)
+    Assignment (=, +=, -=, etc.)
+    Comparison (==, ===, !=, >, <, etc.)
+    Logical (&&, ||, !)
+    Ternary operator (condition ? value1 : value2)

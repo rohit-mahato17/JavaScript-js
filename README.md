@@ -16,3 +16,15 @@
     Comparison (==, ===, !=, >, <, etc.)
     Logical (&&, ||, !)
     Ternary operator (condition ? value1 : value2)
+
+---
+
+🟠 2. Control Flow
+
+    Conditional statements
+       if, else if, else
+       switch
+    Loops
+        for, while, do...while
+        for...of, for...in
+    break and continue
